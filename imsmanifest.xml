@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ============================================================
+  MANIFIESTO SCORM 1.2 — Modelo de Agregación de Contenido (CAM)
+  Recurso Educativo Digital: "Circuito Vivo: La Misión de Chispa"
+  Área: Tecnología e Informática | Grado 6.º–7.º
+  Perfil de metadatos: IEEE LOM 1484.12.1-2002 / adaptación LOM-CO (MEN Colombia)
+  ============================================================
+-->
+<manifest identifier="MAN-CIRCUITO-VIVO-V1"
+          version="1.0"
+          xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+          xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+          xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                              http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                              http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+
+  <!-- ==========================================================
+       BLOQUE 1: METADATOS (perfil LOM-CO)
+       ========================================================== -->
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+
+    <imsmd:lom>
+
+      <!-- 1. GENERAL -->
+      <imsmd:general>
+        <imsmd:identifier>REDA-UDC-CIRCUITOVIVO-2026-001</imsmd:identifier>
+        <imsmd:title>
+          <imsmd:langstring xml:lang="es">Circuito Vivo: La Misión de Chispa</imsmd:langstring>
+        </imsmd:title>
+        <imsmd:language>es-CO</imsmd:language>
+        <imsmd:description>
+          <imsmd:langstring xml:lang="es">Recurso educativo digital gamificado que permite a estudiantes de grado sexto y séptimo construir y simular circuitos eléctricos básicos. A través de cinco misiones progresivas el estudiante identifica los componentes de un circuito, diferencia las conexiones en serie y en paralelo, y distingue materiales conductores de materiales aislantes.</imsmd:langstring>
+        </imsmd:description>
+        <imsmd:keyword><imsmd:langstring xml:lang="es">circuito eléctrico</imsmd:langstring></imsmd:keyword>
+        <imsmd:keyword><imsmd:langstring xml:lang="es">circuito en serie</imsmd:langstring></imsmd:keyword>
+        <imsmd:keyword><imsmd:langstring xml:lang="es">circuito en paralelo</imsmd:langstring></imsmd:keyword>
+        <imsmd:keyword><imsmd:langstring xml:lang="es">conductores y aislantes</imsmd:langstring></imsmd:keyword>
+        <imsmd:keyword><imsmd:langstring xml:lang="es">gamificación</imsmd:langstring></imsmd:keyword>
+        <imsmd:keyword><imsmd:langstring xml:lang="es">educación básica secundaria</imsmd:langstring></imsmd:keyword>
+        <imsmd:coverage>
+          <imsmd:langstring xml:lang="es">Colombia</imsmd:langstring>
+        </imsmd:coverage>
+        <imsmd:structure>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">linear</imsmd:langstring></imsmd:value>
+        </imsmd:structure>
+        <imsmd:aggregationlevel>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">2</imsmd:langstring></imsmd:value>
+        </imsmd:aggregationlevel>
+      </imsmd:general>
+
+      <!-- 2. CICLO DE VIDA -->
+      <imsmd:lifecycle>
+        <imsmd:version>
+          <imsmd:langstring xml:lang="es">1.0</imsmd:langstring>
+        </imsmd:version>
+        <imsmd:status>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">final</imsmd:langstring></imsmd:value>
+        </imsmd:status>
+        <imsmd:contribute>
+          <imsmd:role>
+            <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+            <imsmd:value><imsmd:langstring xml:lang="x-none">author</imsmd:langstring></imsmd:value>
+          </imsmd:role>
+          <imsmd:centity>
+            <imsmd:vcard>BEGIN:VCARD FN:[Nombre del estudiante] ORG:Universidad de Cartagena END:VCARD</imsmd:vcard>
+          </imsmd:centity>
+          <imsmd:date>
+            <imsmd:datetime>2026-08-22</imsmd:datetime>
+          </imsmd:date>
+        </imsmd:contribute>
+      </imsmd:lifecycle>
+
+      <!-- 3. META-METADATOS -->
+      <imsmd:metametadata>
+        <imsmd:metadatascheme>LOMv1.0</imsmd:metadatascheme>
+        <imsmd:metadatascheme>ADL SCORM 1.2</imsmd:metadatascheme>
+        <imsmd:metadatascheme>LOM-CO v1.0</imsmd:metadatascheme>
+        <imsmd:language>es-CO</imsmd:language>
+      </imsmd:metametadata>
+
+      <!-- 4. TÉCNICO -->
+      <imsmd:technical>
+        <imsmd:format>text/html</imsmd:format>
+        <imsmd:format>text/css</imsmd:format>
+        <imsmd:format>application/javascript</imsmd:format>
+        <imsmd:size>72000</imsmd:size>
+        <imsmd:location>index.html</imsmd:location>
+        <imsmd:requirement>
+          <imsmd:type>
+            <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+            <imsmd:value><imsmd:langstring xml:lang="x-none">browser</imsmd:langstring></imsmd:value>
+          </imsmd:type>
+          <imsmd:name>
+            <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+            <imsmd:value><imsmd:langstring xml:lang="x-none">any</imsmd:langstring></imsmd:value>
+          </imsmd:name>
+          <imsmd:minimumversion>Compatible con HTML5 y ECMAScript 5</imsmd:minimumversion>
+        </imsmd:requirement>
+        <imsmd:installationremarks>
+          <imsmd:langstring xml:lang="es">Cargar el archivo ZIP en el LMS como paquete SCORM 1.2. No requiere complementos ni instalación adicional.</imsmd:langstring>
+        </imsmd:installationremarks>
+        <imsmd:otherplatformrequirements>
+          <imsmd:langstring xml:lang="es">Funciona sin conexión permanente a internet una vez cargado el paquete. Adaptable a pantallas de escritorio, tableta y teléfono.</imsmd:langstring>
+        </imsmd:otherplatformrequirements>
+      </imsmd:technical>
+
+      <!-- 5. EDUCATIVO -->
+      <imsmd:educational>
+        <imsmd:interactivitytype>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">active</imsmd:langstring></imsmd:value>
+        </imsmd:interactivitytype>
+        <imsmd:learningresourcetype>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">simulation</imsmd:langstring></imsmd:value>
+        </imsmd:learningresourcetype>
+        <imsmd:learningresourcetype>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">exercise</imsmd:langstring></imsmd:value>
+        </imsmd:learningresourcetype>
+        <imsmd:interactivitylevel>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">very high</imsmd:langstring></imsmd:value>
+        </imsmd:interactivitylevel>
+        <imsmd:semanticdensity>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">medium</imsmd:langstring></imsmd:value>
+        </imsmd:semanticdensity>
+        <imsmd:intendedenduserrole>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">learner</imsmd:langstring></imsmd:value>
+        </imsmd:intendedenduserrole>
+        <imsmd:context>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">school</imsmd:langstring></imsmd:value>
+        </imsmd:context>
+        <imsmd:typicalagerange>
+          <imsmd:langstring xml:lang="es">11-13</imsmd:langstring>
+        </imsmd:typicalagerange>
+        <imsmd:difficulty>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">easy</imsmd:langstring></imsmd:value>
+        </imsmd:difficulty>
+        <imsmd:typicallearningtime>
+          <imsmd:datetime>PT35M</imsmd:datetime>
+        </imsmd:typicallearningtime>
+        <imsmd:description>
+          <imsmd:langstring xml:lang="es">Se recomienda usarlo como actividad de exploración previa a la práctica con material real, o como refuerzo posterior. El docente puede revisar en el LMS el puntaje y las interacciones registradas por cada estudiante.</imsmd:langstring>
+        </imsmd:description>
+        <imsmd:language>es-CO</imsmd:language>
+      </imsmd:educational>
+
+      <!-- 6. DERECHOS -->
+      <imsmd:rights>
+        <imsmd:cost>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">no</imsmd:langstring></imsmd:value>
+        </imsmd:cost>
+        <imsmd:copyrightandotherrestrictions>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">yes</imsmd:langstring></imsmd:value>
+        </imsmd:copyrightandotherrestrictions>
+        <imsmd:description>
+          <imsmd:langstring xml:lang="es">Obra original licenciada bajo Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0). Se autoriza su uso, copia y adaptación con fines educativos no comerciales, citando la autoría. Amparado por la Ley 23 de 1982 y la Ley 1915 de 2018 de la República de Colombia.</imsmd:langstring>
+        </imsmd:description>
+      </imsmd:rights>
+
+      <!-- 7. RELACIÓN -->
+      <imsmd:relation>
+        <imsmd:kind>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">isbasedon</imsmd:langstring></imsmd:value>
+        </imsmd:kind>
+        <imsmd:resource>
+          <imsmd:description>
+            <imsmd:langstring xml:lang="es">Estándares Básicos de Competencias en Tecnología e Informática — Guía 30, Ministerio de Educación Nacional de Colombia (2008).</imsmd:langstring>
+          </imsmd:description>
+        </imsmd:resource>
+      </imsmd:relation>
+
+      <!-- 8. CLASIFICACIÓN -->
+      <imsmd:classification>
+        <imsmd:purpose>
+          <imsmd:source><imsmd:langstring xml:lang="x-none">LOMv1.0</imsmd:langstring></imsmd:source>
+          <imsmd:value><imsmd:langstring xml:lang="x-none">educational objective</imsmd:langstring></imsmd:value>
+        </imsmd:purpose>
+        <imsmd:taxonpath>
+          <imsmd:source>
+            <imsmd:langstring xml:lang="es">Áreas obligatorias y fundamentales — Ley 115 de 1994</imsmd:langstring>
+          </imsmd:source>
+          <imsmd:taxon>
+            <imsmd:id>09</imsmd:id>
+            <imsmd:entry><imsmd:langstring xml:lang="es">Tecnología e Informática</imsmd:langstring></imsmd:entry>
+          </imsmd:taxon>
+          <imsmd:taxon>
+            <imsmd:id>09.2</imsmd:id>
+            <imsmd:entry><imsmd:langstring xml:lang="es">Apropiación y uso de la tecnología</imsmd:langstring></imsmd:entry>
+          </imsmd:taxon>
+        </imsmd:taxonpath>
+        <imsmd:description>
+          <imsmd:langstring xml:lang="es">Objetivo de aprendizaje: identificar los componentes de un circuito eléctrico básico, diferenciar las conexiones en serie y en paralelo, y clasificar materiales como conductores o aislantes.</imsmd:langstring>
+        </imsmd:description>
+      </imsmd:classification>
+
+    </imsmd:lom>
+  </metadata>
+
+  <!-- ==========================================================
+       BLOQUE 2: ORGANIZACIÓN (estructura del contenido)
+       ========================================================== -->
+  <organizations default="ORG-CIRCUITO-VIVO">
+    <organization identifier="ORG-CIRCUITO-VIVO" structure="hierarchical">
+      <title>Circuito Vivo: La Misión de Chispa</title>
+
+      <item identifier="ITEM-JUEGO" identifierref="RES-JUEGO" isvisible="true">
+        <title>Misión completa: recupera la energía de la ciudad</title>
+        <adlcp:masteryscore>70</adlcp:masteryscore>
+        <adlcp:maxtimeallowed>01:00:00</adlcp:maxtimeallowed>
+        <adlcp:timelimitaction>continue,no message</adlcp:timelimitaction>
+        <adlcp:datafromlms></adlcp:datafromlms>
+        <adlcp:prerequisites type="aicc_script"></adlcp:prerequisites>
+      </item>
+
+    </organization>
+  </organizations>
+
+  <!-- ==========================================================
+       BLOQUE 3: RECURSOS (archivos físicos del paquete)
+       ========================================================== -->
+  <resources>
+    <resource identifier="RES-JUEGO"
+              type="webcontent"
+              adlcp:scormtype="sco"
+              href="index.html">
+      <file href="index.html"/>
+      <file href="assets/css/estilos.css"/>
+      <file href="assets/js/scorm-api.js"/>
+      <file href="assets/js/juego.js"/>
+      <file href="metadata/lomco.xml"/>
+    </resource>
+  </resources>
+
+</manifest>

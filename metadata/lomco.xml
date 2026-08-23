@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Ficha de catalogación LOM-CO v1.0
+  Perfil de aplicación colombiano derivado de IEEE 1484.12.1-2002 (LOM)
+  Empleado por el Banco Nacional de Objetos de Aprendizaje del MEN.
+  Este archivo permite catalogar el recurso en un repositorio
+  institucional de manera independiente del paquete SCORM.
+-->
+<lomco xmlns="http://www.colombiaaprende.edu.co/xsd/lomco_v1p0"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <general>
+    <identificador>REDA-UDC-CIRCUITOVIVO-2026-001</identificador>
+    <titulo idioma="es">Circuito Vivo: La Misión de Chispa</titulo>
+    <idioma>es-CO</idioma>
+    <descripcion idioma="es">Juego educativo digital en el que estudiantes de grado 6.º y 7.º arman y ponen a prueba circuitos eléctricos básicos a lo largo de cinco misiones. Cada misión introduce un concepto —circuito cerrado, conexión en serie, conexión en paralelo, conductores y aislantes— y cierra con un reto integrador de cinco preguntas.</descripcion>
+    <palabrasClave>
+      <palabra>circuito eléctrico</palabra>
+      <palabra>circuito en serie</palabra>
+      <palabra>circuito en paralelo</palabra>
+      <palabra>conductores</palabra>
+      <palabra>aislantes</palabra>
+      <palabra>gamificación</palabra>
+      <palabra>simulación</palabra>
+    </palabrasClave>
+    <cobertura idioma="es">Colombia — educación básica secundaria</cobertura>
+    <estructura>lineal</estructura>
+    <nivelAgregacion>2</nivelAgregacion>
+  </general>
+
+  <cicloVida>
+    <version>1.0</version>
+    <estado>final</estado>
+    <contribucion>
+      <rol>autor</rol>
+      <entidad>[Nombre del estudiante] — Universidad de Cartagena</entidad>
+      <fecha>2026-08-22</fecha>
+    </contribucion>
+  </cicloVida>
+
+  <metaMetadatos>
+    <esquema>LOM-CO v1.0</esquema>
+    <esquema>IEEE 1484.12.1-2002</esquema>
+    <idioma>es-CO</idioma>
+  </metaMetadatos>
+
+  <tecnico>
+    <formato>text/html</formato>
+    <formato>text/css</formato>
+    <formato>application/javascript</formato>
+    <tamano unidad="bytes">72000</tamano>
+    <ubicacion>index.html</ubicacion>
+    <requisitos>Navegador con soporte HTML5 y ECMAScript 5. Sin complementos.</requisitos>
+    <empaquetado>SCORM 1.2 (ADL) — SCO único</empaquetado>
+    <observacionesInstalacion idioma="es">Cargar el archivo circuito-vivo-scorm.zip como paquete SCORM en el LMS institucional.</observacionesInstalacion>
+  </tecnico>
+
+  <educativo>
+    <tipoInteractividad>activo</tipoInteractividad>
+    <tipoRecurso>simulación</tipoRecurso>
+    <tipoRecurso>ejercicio</tipoRecurso>
+    <nivelInteractividad>muy alto</nivelInteractividad>
+    <densidadSemantica>media</densidadSemantica>
+    <destinatario>estudiante</destinatario>
+    <contexto>educación básica secundaria</contexto>
+    <rangoEdad>11-13</rangoEdad>
+    <dificultad>fácil</dificultad>
+    <tiempoAprendizaje>PT35M</tiempoAprendizaje>
+    <areaCurricular>Tecnología e Informática</areaCurricular>
+    <grado>6.º y 7.º</grado>
+    <competencia idioma="es">Apropiación y uso de la tecnología: reconozco y utilizo artefactos y sistemas tecnológicos, identificando sus componentes y su funcionamiento.</competencia>
+    <objetivoAprendizaje idioma="es">Identificar los elementos mínimos de un circuito eléctrico, diferenciar la conexión en serie de la conexión en paralelo y clasificar materiales como conductores o aislantes.</objetivoAprendizaje>
+  </educativo>
+
+  <derechos>
+    <costo>no</costo>
+    <restricciones>sí</restricciones>
+    <licencia>CC BY-NC-SA 4.0 Internacional</licencia>
+    <descripcion idioma="es">Obra original del autor. Se permite compartir y adaptar con fines educativos no comerciales, reconociendo la autoría y manteniendo la misma licencia. Protegida por la Ley 23 de 1982 y la Ley 1915 de 2018 de la República de Colombia.</descripcion>
+  </derechos>
+
+  <relacion>
+    <tipo>estáBasadoEn</tipo>
+    <recurso idioma="es">Ministerio de Educación Nacional (2008). Guía 30: Ser competente en tecnología, una necesidad para el desarrollo.</recurso>
+  </relacion>
+
+  <clasificacion>
+    <proposito>objetivo educativo</proposito>
+    <rutaTaxonomica>
+      <fuente>Áreas obligatorias y fundamentales — Ley 115 de 1994</fuente>
+      <taxon id="09">Tecnología e Informática</taxon>
+      <taxon id="09.2">Apropiación y uso de la tecnología</taxon>
+      <taxon id="09.2.3">Sistemas y componentes eléctricos</taxon>
+    </rutaTaxonomica>
+  </clasificacion>
+
+</lomco>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circuito Vivo: La Misión de Chispa</title>
+<meta name="description" content="Juego educativo digital sobre circuitos eléctricos básicos para estudiantes de grado 6.º y 7.º.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body>
+
+<a class="salto-contenido" href="#zona-juego">Saltar al área de juego</a>
+
+<header class="barra">
+  <div class="marca">
+    <svg class="logo-rayo" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>
+    <div>
+      <p class="marca-titulo">Circuito Vivo</p>
+      <p class="marca-sub">La misión de Chispa</p>
+    </div>
+  </div>
+
+  <div class="marcadores">
+    <div class="marcador" title="Puntaje acumulado">
+      <span class="marcador-valor" id="ui-puntaje">0</span>
+      <span class="marcador-rotulo">Puntos</span>
+    </div>
+    <div class="marcador" title="Estrellas obtenidas">
+      <span class="marcador-valor" id="ui-estrellas">0<span class="de">/15</span></span>
+      <span class="marcador-rotulo">Estrellas</span>
+    </div>
+    <div class="progreso" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progreso del curso" id="ui-progreso">
+      <div class="progreso-relleno" id="ui-progreso-relleno"></div>
+    </div>
+  </div>
+
+  <button class="btn-icono" id="btn-guardar" title="Guardar progreso en la plataforma">
+    <span aria-hidden="true">💾</span> Guardar
+  </button>
+</header>
+
+<main>
+
+  <!-- ====== PANTALLA: MAPA DE MISIONES ====== -->
+  <section class="pantalla activa" id="pantalla-mapa" aria-labelledby="titulo-mapa">
+    <div class="intro">
+      <p class="etiqueta">Tecnología e informática · Grado 6.º–7.º</p>
+      <h1 id="titulo-mapa">Un apagón dejó la ciudad a oscuras.</h1>
+      <p class="bajada">Eres <strong>Chispa</strong>, aprendiz de ingeniería eléctrica. Debes recorrer cinco zonas y devolverle la energía a cada una armando el circuito correcto. Cada zona te enseña algo nuevo.</p>
+    </div>
+
+    <ol class="mapa" id="mapa-niveles"></ol>
+
+    <div class="diario">
+      <h2 class="diario-titulo"><span aria-hidden="true">📓</span> Diario del ingeniero</h2>
+      <p class="diario-vacio" id="diario-vacio">Aún no has desbloqueado conceptos. Completa la zona 1 para escribir tu primera página.</p>
+      <ul class="diario-lista" id="diario-lista"></ul>
+      <div class="insignias" id="insignias" aria-label="Insignias obtenidas"></div>
+    </div>
+  </section>
+
+  <!-- ====== PANTALLA: NIVEL EN CURSO ====== -->
+  <section class="pantalla" id="pantalla-nivel" aria-labelledby="titulo-nivel">
+    <div class="nivel-cabecera">
+      <button class="btn-volver" id="btn-volver" type="button">&larr; Mapa</button>
+      <div>
+        <p class="etiqueta" id="nivel-zona">Zona</p>
+        <h2 id="titulo-nivel">Nivel</h2>
+      </div>
+      <div class="intentos" id="ui-intentos" aria-live="polite"></div>
+    </div>
+
+    <p class="mision" id="nivel-mision"></p>
+
+    <div class="taller" id="zona-juego">
+
+      <!-- Bandeja de componentes -->
+      <aside class="bandeja" aria-labelledby="titulo-bandeja">
+        <h3 id="titulo-bandeja" class="bandeja-titulo">Caja de componentes</h3>
+        <p class="bandeja-ayuda">Toca un componente y luego toca la ranura donde va. También puedes arrastrarlo.</p>
+        <ul class="bandeja-lista" id="bandeja-lista"></ul>
+      </aside>
+
+      <!-- Tablero del circuito -->
+      <div class="tablero-envoltura">
+        <div class="tablero" id="tablero">
+          <svg class="cableado" id="cableado" viewBox="0 0 600 340" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+          <div class="ranuras" id="ranuras"></div>
+        </div>
+
+        <div class="controles">
+          <button class="btn btn-primario" id="btn-energizar" type="button">
+            <span aria-hidden="true">⚡</span> Energizar circuito
+          </button>
+          <button class="btn btn-secundario" id="btn-extra" type="button" hidden></button>
+          <button class="btn btn-fantasma" id="btn-reiniciar" type="button">Vaciar tablero</button>
+        </div>
+
+        <p class="retro" id="retro" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <!-- Quiz integrador (nivel 5) -->
+    <div class="quiz" id="quiz" hidden>
+      <div class="quiz-progreso" id="quiz-progreso"></div>
+      <h3 class="quiz-pregunta" id="quiz-pregunta"></h3>
+      <ul class="quiz-opciones" id="quiz-opciones"></ul>
+      <p class="quiz-retro" id="quiz-retro" role="status" aria-live="polite"></p>
+      <button class="btn btn-primario" id="quiz-siguiente" type="button" hidden>Siguiente pregunta</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- ====== MODAL DE RESULTADO ====== -->
+<div class="velo" id="velo" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <div class="modal-estrellas" id="modal-estrellas" aria-hidden="true"></div>
+    <h2 class="modal-titulo" id="modal-titulo"></h2>
+    <p class="modal-texto" id="modal-texto"></p>
+    <div class="modal-concepto" id="modal-concepto"></div>
+    <div class="modal-acciones">
+      <button class="btn btn-fantasma" id="modal-repetir" type="button">Repetir zona</button>
+      <button class="btn btn-primario" id="modal-continuar" type="button">Continuar</button>
+    </div>
+  </div>
+</div>
+
+<footer class="pie">
+  <p>Circuito Vivo · Recurso Educativo Digital empaquetado bajo SCORM 1.2 y catalogado con metadatos LOM-CO.</p>
+  <p>Licencia <strong>CC BY-NC-SA 4.0</strong> · Maestría en Recursos Digitales Aplicados a la Educación</p>
+  <p class="pie-estado" id="pie-estado">Estado de la conexión con la plataforma: verificando…</p>
+</footer>
+
+<script src="assets/js/scorm-api.js"></script>
+<script src="assets/js/juego.js"></script>
+</body>
+</html>
